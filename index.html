@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Portal</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>🎬 Movie Portal</h1>
+  <button onclick="toggleTheme()">🌙 Theme</button>
+</header>
+
+<nav class="nav">
+  <a href="index.html">Home</a>
+  <a href="movies.html">Movies</a>
+  <a href="login.html">Login</a>
+</nav>
+
+<section class="hero">
+  <h2>Find Your Favorite Movies & Series</h2>
+  <input type="text" placeholder="Search..." onkeyup="searchMovies()" id="search">
+</section>
+
+<section class="grid">
+
+  <div class="card">
+    <img src="assets/images/movie1.jpg">
+    <h3>Action Movie</h3>
+    <button onclick="addToWatchlist('Action Movie')">❤️ Add</button>
+  </div>
+
+  <div class="card">
+    <img src="assets/images/movie2.jpg">
+    <h3>Drama Movie</h3>
+    <button onclick="addToWatchlist('Drama Movie')">❤️ Add</button>
+  </div>
+
+</section>
+
+<script src="/main.js"></script>
+</body>
+</html>
